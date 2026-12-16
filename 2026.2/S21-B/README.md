@@ -66,6 +66,8 @@ flowchart TD
 ```
 
 ## Código do Arduino
+
+```c
 // Saídas do CD4511
 #define PinoA0 4
 #define PinoA1 5
@@ -181,9 +183,10 @@ void digito(int valor) {
     digitalWrite(PinoA3, HIGH);
   }
 }
+```
 
 ## Lista de componentes
-| ﻿Nome | Quantidade | Componente |
+| Nome | Quantidade | Componente |
 |---|---|---|
 | U1 | 1 |  Arduino Uno R3 |
 | 1 | 1 |  Placa de ensaio pequena |
