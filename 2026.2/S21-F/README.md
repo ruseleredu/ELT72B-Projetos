@@ -14,38 +14,9 @@ Aprenda a usar um botão e acender um LED usando Arduino.
 - https://mermaid.live/
 - [State diagrams](https://mermaid.live/edit#pako:eNqNVM1y2jAQfpUdndoBU8w_bkmHQH5ISNopPcXkICwBmtpaurJTWoaH6fTUzvTYJ-DFOpKxm0wuPVmydr-_1WjHIhSSBWwZ45dozSmFj-M5zTUAwPBFONGH35HC-5fgeSdwGo5QL9UqI06wURoNCAkLTA9_pKnC9GxsQMKKsg0aePfh9ZsFvTqZaBUpTkBcC0xmUgqIMIFh_b7gOXXgo3CGlEpOoPGBQ4QUgJGfM6kjxYFQcMFhcISBeq3WLAFGDmAcTnREMpE6tXSuITh-K5WyeOyKz8KzrVoochSHX44jwmQTy9QtIEGTEqdZoaDsP3P957v3nDgoGEAdeHr4WSj0wA-c76HSgsP68B023Bg0YHH1UpKit3sLVgCeg-fBTCUO9yIcrjJOghNIiCW5dH8gPChut6eYcszxjdI8BpnkefuAWb5qQAWEXGCmIwkVMBjbOHKY0sSFI7vcSRNhvOYwGDzKWsFTgZdW4K1VYZsm4WjNE6uPCAPYKBNxymff3JYEE1d7Fd5JKofhspLAC4O-Kcuv8ivwjLWI5TocRlIL6YhAuOsBuXhlp8yPp0c_Je51PqxncZduprtC2wAa9aNxWzZ9TH9TeH5QKZLiT223_9m-ceW3_2v79rnt6RN5I1ZlK1KCBSllssoSSQm3W7az5XOWrmUi5yyAOSMpsq0nOH3yIoyR5myu96zKNlzfISYFBGG2WrNgyWMj3SELdmzLAr_frXV7frfTbTT7Xb_Vq7KvLPAarWat3m83Om2_2-z5zf6-yr45OL_WsD-arU6n3au32lUmhY3nJn9R3MOy_wvjKGHG)
 
+
 ```mermaid
-stateDiagram-v2
-
-    [*] --> Setup
-
-    state Setup {
-        S_PinMode2_Input: pinMode(Button, INPUT)
-        S_PinMode10_Output: pinMode(LED, OUTPUT)       
-        S_PinMode2_Input --> S_PinMode10_Output       
-    }
-
-    Setup --> Loop: Setup Completion
-
-    state Loop {
-        L_Start: Start
-        L_ReadButton: digitalRead(Button) 
-  
-        L_LED_ON: digitalWrite(LED, HIGH)
-        L_LED_OFF: digitalWrite(LED, LOW)
-        L_Delay: delay(10)
-
-        L_Start --> L_ReadButton
-
-        L_ReadButton --> L_LED_ON: if (HIGH)
-        L_ReadButton --> L_LED_OFF: else (LOW)
-
-        L_LED_ON --> L_Delay: Delay a little bit
-        L_LED_OFF --> L_Delay: Delay a little bit
-
-        L_Delay --> L_Start: Loop continues
-
-    }flowchart TD
+flowchart TD
     A([Início]) --> B[Configurar pinos de botões, LEDs e grupos OR;<br/>Iniciar randomSeed com A0]
     B --> C[Sortear nova cor: sequencia rodada = random 0..3]
     C --> D[Incrementar rodada: rodada++]
