@@ -1,0 +1,11 @@
+﻿Nome,Quantidade,Componente
+"U1","1"," Arduino Uno R3"
+"S1, S2, S3, S5","4"," Botão"
+"D1","1","Vermelho LED"
+"R1, R2, R9, R4","4","10 kΩ Resistor"
+"D3","1","Azul LED"
+"D4","1","Verde LED"
+"5","1"," Placa de ensaio"
+"D5","1","Amarelo LED"
+"U3","1"," Porta quad OR"
+"R5, R6, R7, R8","4","330 Ω Resistor"
